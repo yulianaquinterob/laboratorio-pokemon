@@ -1,7 +1,6 @@
 export function crearTarjeta(pokemon) {
   const tarjeta = document.createElement("div");
   tarjeta.classList.add("card");
-  tarjeta.style.width = "18rem";
   tarjeta.dataset.nombre = pokemon.nombre;
   tarjeta.dataset.imagen = pokemon.imagen;
   tarjeta.dataset.ataque = pokemon.ataque;
@@ -32,7 +31,7 @@ export function crearTarjeta(pokemon) {
   const botones = document.createElement("div");
   botones.classList.add("card-body");
   const btnAgregar = document.createElement("button");
-  btnAgregar.classList.add("boton-agregar", "btn", "btn-primary", "me-2");
+  btnAgregar.classList.add("boton-agregar", "btn", "btn-primary");
   btnAgregar.textContent = "Agregar a favoritos";
   const btnEliminar = document.createElement("button");
   btnEliminar.classList.add("btn-eliminar", "btn", "btn-danger");
